@@ -1,0 +1,491 @@
+.page-section__title {
+  font-family: $font-headings;
+  font-size: rem-calc(48);
+  line-height: 1;
+  margin: 0;
+
+  @include breakpoint(large) {
+    font-size: rem-calc(38);
+  }
+  @include breakpoint(medium) {
+    font-size: rem-calc(30);
+  }
+}
+
+p {
+  font-size: rem-calc(18);
+  line-height: 1.2;
+  margin: 0 0 24px;
+
+  @include breakpoint(medium) {
+    font-size: rem-calc(16);
+  }
+
+  &:last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+.page-header {
+  &__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 407px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 24px;
+    margin: 32px 0 0;
+    border-radius: 4px;
+
+    @include breakpoint(medium) {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      padding: 20px 12px;
+      margin: 32px 0 0;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 50%);
+      z-index: 1;
+    }
+  }
+
+  &__text {
+    font-family: $font-headings;
+    color: $white;
+    position: relative;
+    padding-bottom: 6px;
+    z-index: 2;
+
+    &::before {
+      content: '';
+      display: block;
+      width: 218px;
+      height: 2px;
+      background-color: $white;
+      margin-bottom: 17px;
+
+      @include breakpoint(medium) {
+        margin-bottom: 16px;
+      }
+    }
+
+    .h1 {
+      line-height: 1.1;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin: 0 !important;
+
+      @include breakpoint(small) {
+        font-size: rem-calc(40);
+      }
+    }
+
+    .sub_title {
+      font-family: $font-headings;
+      font-size: rem-calc(18);
+      line-height: 1.1;
+      margin: 0 !important;
+    }
+  }
+
+  &__logo-col {
+    padding: 33px 30px;
+    background-color: $white;
+    position: relative;
+    z-index: 2;
+
+    @include breakpoint(large) {
+      padding: 16px;
+    }
+  }
+
+  &__logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  &__logo-text {
+    font-family: $font-headings;
+    font-size: rem-calc(33);
+    font-weight: 500;
+    color: #000;
+
+    @include breakpoint(large) {
+      font-size: rem-calc(22);
+    }
+
+    @include breakpoint(large) {
+      font-size: rem-calc(19);
+    }
+  }
+
+  &__logo-img {
+    width: 80px;
+    height: 66px;
+    object-fit: contain;
+
+    @include breakpoint(large) {
+      width: 50px;
+      height: 50px;
+    }
+
+    @include breakpoint(large) {
+      width: 38px;
+      height: 32px;
+    }
+  }
+}
+
+.about-section {
+  margin: 104px 0 144px;
+
+  @include breakpoint(medium) {
+    margin: 32px 0 64px;
+  }
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "left right";
+    gap: 32px;
+    align-items: stretch;
+    font-family: $font-headings;
+  
+    @include breakpoint(medium) {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "right"
+        "left";
+      gap: 24px;
+    }
+  }
+
+  &__content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    grid-area: left;
+  }
+
+  &__title {
+    font-size: rem-calc(38);
+    font-weight: 500;
+    line-height: 1.2;
+    color: $black;
+    margin: 0;
+
+    @include breakpoint(medium) {
+      font-size: rem-calc(30);
+      line-height: 1.1;
+    }
+  }
+
+  &__text {
+    padding-right: 40px;
+
+    @include breakpoint(xlarge) {
+      padding-right: 0px;
+    }
+  }
+
+
+  &__year {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    background-color: $gray-bg;
+    padding: 48px 24px;
+
+    @include breakpoint(small) {
+      padding: 20px 22px;
+    }
+  }
+
+  &__year-number {
+    font-size: rem-calc(72);
+    font-weight: 700;
+    line-height: 1;
+    color: #353535;
+  }
+
+  &__year-text {
+    font-size: rem-calc(18);
+    font-weight: 500;
+    color: #8F8F8F;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    grid-area: right;
+  }
+}
+
+.reliability-section {
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #353535;
+    padding: 32px;
+
+    @include breakpoint(medium) {
+      grid-template-columns: 1fr;
+      padding: 16px;
+    }
+  }
+
+  &__image-wrapper {
+    position: relative;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  &__content {
+    color: $white;
+    font-family: $font-headings;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 190px;
+    padding-right: 80px;
+
+    @include breakpoint(xlarge) {
+      padding-right: 0px;
+      gap: 70px;
+    }
+    @include breakpoint(medium) {
+      gap: 32px;
+    }
+  }
+
+  &__text {
+
+    p {
+      margin: 0 0 30px;
+    }
+  }
+}
+
+.list-section {
+  margin: 144px 0 136px;
+
+  @include breakpoint(medium) {
+    margin: 64px 0;
+  }
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "left right";
+    gap: 32px;
+    align-items: stretch;
+
+    @include breakpoint(xlarge) {
+      gap: 20px;
+    }
+
+    @include breakpoint(medium) {
+      grid-template-columns: 1fr;
+      grid-template-areas: "right" "left"; 
+      gap: 32px;
+    }
+  }
+
+  &__content {
+    font-family: $font-headings;
+    color: $black;
+    padding-right: 20px;
+    grid-area: left;
+
+    @include breakpoint(xlarge) {
+      padding-right: 0;
+    }
+  }
+
+  .page-section__title {
+    margin: 0 0 37px;
+
+    @include breakpoint(medium) {
+      margin: 0 0 16px;
+    }
+  }
+
+  &__text {
+    margin-bottom: 23px;    
+  }
+
+  &__list {
+    list-style: none;
+    background-color: $gray-bg;
+    padding: 16px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  &__list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  &__list-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+
+    @include breakpoint(medium) {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  &__list-icon-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+
+  &__image-wrapper {
+    border-radius: 4px;
+    overflow: hidden;
+    grid-area: right;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+
+.benefits-wrapper {
+  .page-section__title {
+    position: absolute;
+    bottom: 45px;
+    left: 45px;
+    color: $white;
+    z-index: 2;
+    padding-right: 50px;
+    line-height: 0.9;
+
+    @include breakpoint(large) {
+      bottom: 21px;
+      left: 12px;
+      padding-right: 0px;
+    }
+  }
+  .benefits-section {
+    &__grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+
+      @include breakpoint(medium) {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    &__items {
+      background-color: #353535;
+      padding: 40px;
+      border-radius: 0 4px 4px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+
+      @include breakpoint(medium) {
+        padding: 16px;
+        border-radius: 0 0 4px 4px;
+      }
+    }
+
+    &__top-text {
+      font-family: $font-headings;
+      color: $white;
+
+      p {
+        margin: 0 0 17px;
+      }
+    }
+
+    &__items-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px 40px;
+
+      @include breakpoint(medium) {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+.connection {
+  margin: 104px 0 72px;
+
+  @include breakpoint(medium) {
+    margin: 64px 0;
+  }
+}
+.list-section__text-bottom {
+  margin-top: 30px;
+}
+
+.connection .list-section {
+
+  &__content {
+    padding: 27px 32px 32px 32px;
+    background-color: $gray-bg;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    @include breakpoint(xlarge) {
+      padding: 16px;
+    }
+  }
+
+  &__list {
+    padding: 0;
+    gap: 6px;
+  }
+
+  &__text-bottom {
+    margin-top: 30px;
+  }
+
+}

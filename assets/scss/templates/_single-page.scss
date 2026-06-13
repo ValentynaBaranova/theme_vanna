@@ -1,0 +1,106 @@
+.simple-page{
+    background-color: #F6F6F6;
+
+    &__container {
+        max-width: 800px;
+        width: 100%;
+        padding: 16px 25px 24px;
+        background-color: #fff;
+        margin: 0 auto 86px;
+
+        @include breakpoint(medium) { 
+          padding: 24px 16px;
+        }
+    }
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: -10px;
+    }
+    &__icon {
+        height: 48px;
+        width: 48px;
+    }
+    &__title {
+        font-size: rem-calc(50);
+        margin: 0;
+        letter-spacing: 0.3px;
+
+        @include breakpoint(medium) { 
+          font-size: rem-calc(32);
+          text-transform: none;
+        }
+    }
+    &__content {
+        
+        h2 {
+            font-size: rem-calc(22);
+            margin: 40px 0 20px 0;
+            font-weight: 800;
+        }
+        h3 {
+            font-size: rem-calc(16);
+            margin: 20px 0 16px 0;
+            font-weight: 800;
+        }
+
+        p {
+            font-size: rem-calc(16);
+            font-family: $font-headings;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 0 0 18px 0;
+            font-size: rem-calc(16);
+            font-family: $font-headings;
+        }        
+    }
+   
+    .doc-nav {
+        position: sticky;
+        top: 0;
+        border-bottom: 1px solid #ddd;
+        padding: 40px 0 0;
+        margin-bottom: 32px;
+        z-index: 10;
+        a {
+            display: block;
+            padding: 8px 0;
+            text-decoration: none;
+            font-size: rem-calc(22);
+            font-weight: 800;
+            font-family: $font-headings;
+            color: $black;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .doc-section {
+        scroll-margin-top: 90px;
+        margin-bottom: 56px;
+    }
+    .info-table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #bfbfbf;
+        font-size: 16px;
+   
+       th, td {
+        border: 1px solid #bfbfbf;
+        padding: 14px;
+        text-align: left;
+        vertical-align: top;
+      }
+    
+      th {
+        font-weight: 700;
+        background: #f5f5f5;
+      }
+    }
+}

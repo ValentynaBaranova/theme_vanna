@@ -1,0 +1,19 @@
+// Mixin for media queries
+@mixin breakpoint($size, $type: max) {
+  $breakpoint: map-get($breakpoints, $size);
+  @if $breakpoint != null {
+    @if $type == min {
+      $breakpoint: $breakpoint + 1px;
+    }
+    @media (#{$type}-width: #{$breakpoint}) {
+      @content;
+    }
+  } @else {
+    @warn "Breakpoint `#{$size}` not found in `$breakpoints` map.";
+  }
+}
+
+@function rem-calc($value, $base-font-size: $base-font-size) {
+  $value-px: $value + 0px;
+  @return calc($value-px / $base-font-size * 1rem);
+}

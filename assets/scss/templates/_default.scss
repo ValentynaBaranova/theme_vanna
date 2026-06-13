@@ -1,0 +1,22 @@
+.default-template {
+  &--not-found {
+    padding: 150px 0;
+
+    @include breakpoint(medium) {
+      padding: 75px 0;
+    }
+
+    .not-found-content {
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto 0 auto;
+    }
+  }
+}
+
+.cart-errors-wrapper {
+  padding: 100px 0;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}

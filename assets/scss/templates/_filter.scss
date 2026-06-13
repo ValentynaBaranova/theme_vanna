@@ -1,0 +1,321 @@
+.wpc-filters-widget-top-container {
+  display: none;
+}
+
+.wpc-filter-title,
+.wpc-filter-set-widget-title h2, .wpc-filter-header .wpc-filter-title button {
+  font-size: rem-calc(14);
+  font-weight: 700;
+  font-family: $font;
+}
+
+.wpc-filter-collapsible .wpc-filter-title .wpc-open-icon, .wpc-filter-collapsible-reverse.wpc-filter-collapsible.wpc-closed .wpc-filter-title .wpc-open-icon, .wpc-filter-collapsible.wpc-closed .wpc-filter-title .wpc-open-icon, .wpc-filter-has-selected.wpc-closed .wpc-filter-title .wpc-open-icon {
+  border-left: 2px solid #353535 !important;
+  border-top: 2px solid #353535 !important;
+}
+
+.wpc-filter-set-widget-title,
+.wpc-filters-section {
+  margin: 15px 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #E3E3E3;
+}
+
+.wpc-filters-main-wrap li.wpc-term-item {
+  @include breakpoint(medium) {
+    margin-bottom: 7px !important;
+  }
+}
+
+.wpc-filters-main-wrap ul.wpc-filters-ul-list {
+  padding: 2px 0 0 0 !important;
+}
+
+.wpc-filters-main-wrap .wpc-radio-item.wpc-term-disabled input[type=radio], .wpc-filters-main-wrap .wpc-checkbox-item.wpc-term-disabled > div > input[type=checkbox], .wpc-filters-main-wrap .wpc-checkbox-item.wpc-term-disabled > div > input[type=checkbox]:after, .wpc-filters-main-wrap .wpc-term-count-0:not(.wpc-has-not-empty-children) input[type=radio] {
+  border-color: #D2D5DA !important;
+}
+
+li.wpc-term-item ul.children, li.wpc-term-item > .wpc-term-item-content-wrapper + ul.children {
+  padding-left: 0;
+  margin-bottom: 16px;
+  margin-top: 8px !important;
+}
+
+.wpc-filters-main-wrap input[type=radio]:checked, .wpc-filters-main-wrap input[type=checkbox]:checked {
+  border-color: #353535 !important;
+  background: #353535 !important;
+}
+
+.wpc-filters-main-wrap input[type=checkbox]:after {
+  border: 2px solid #fff !important;
+  border-top: 0 !important;
+  border-left: 0 !important;
+}
+
+.wpc-filters-main-wrap input[type=checkbox], .wpc-filters-main-wrap input[type=radio] {
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 4px !important;
+  min-width: 16px !important;
+}
+
+.wpc-filters-main-wrap input[type=checkbox]:after {
+  left: 3px !important;
+  top: 0px !important;
+}
+
+.widget_wpc_filters_widget {
+  margin: 22px 0 0 8px;
+
+  @include breakpoint(xlarge) {
+    margin: 0;
+  }
+}
+
+.wpc-filter-_price {
+  max-width: 250px;
+}
+
+.wpc_show_bottom_widget .wpc-filters-open-button-container {
+  margin: 0 !important;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.wpc-filters-range-slider-wrapper {
+  margin: 1.5em 13px 10px 16px !important;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-column {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-max-column::before {
+  content: "–";
+  position: absolute;
+  left: 50%;
+  top: 37px;
+  transform: translateX(-50%);
+  color: #111;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider input.wpc-filters-range-min,
+.wpc-filter-range-form.wpc-form-has-slider input.wpc-filters-range-max {
+  width: 100%;
+  height: 35px;
+  padding: 0 0 0 8px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-family: $font;
+  font-size: 14px;
+  box-shadow: none;
+  outline: none;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider input[type="number"]::-webkit-outer-spin-button,
+.wpc-filter-range-form.wpc-form-has-slider input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-slider-control.ui-slider {
+  height: 4px;
+  border: none;
+  border-radius: 999px;
+  background: #cfcfcf;
+  box-shadow: none;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-slider-control .ui-slider-range {
+  background: rgba(0, 0, 0, 0.35) !important;
+  border-radius: 999px;
+}
+
+.wpc-filter-range-form.wpc-form-has-slider .wpc-filters-range-slider-control .ui-slider-handle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: none;
+  background: #111;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: none;
+}
+
+.wpc-icon-html-wrapper {
+  display: none;
+}
+
+body .wpc-filters-open-button-container a.wpc-filters-open-widget, body .wpc-filters-open-button-container a.wpc-open-close-filters-button {
+  border: none !important;
+  border-radius: 4px !important;
+  line-height: 1 !important;
+  padding: 4px 8px !important;
+  background-color: #353535 !important;
+  color: $white !important;
+  font-weight: 500 !important;
+  font-size: rem-calc(14);
+}
+
+.wpc-button-inner:before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  background: url("../img/filter.svg") no-repeat center;
+  background-size: 20px 20px;
+  vertical-align: middle;
+}
+
+.wpc_show_bottom_widget .wpc-inner-widget-chips-wrapper {
+  @include breakpoint(medium) {
+    padding: 0px 16px !important;
+  }
+}
+
+.wpc_show_bottom_widget .wpc-filters-widget-wrapper {
+  @include breakpoint(medium) {
+    padding: 0px 16px 15px !important;
+  }
+}
+
+.wpc-filter-chips-list a, body .wpc-filter-chips-list li.wpc-filter-chip a, body .wpc-filter-chips-list li.wpc-chip-reset-all a {
+  border-radius: 4px !important;
+  font-size: rem-calc(14);
+  padding: 9px 12px !important;
+  border: 1px solid #E3E3E3 !important;
+  color: $black !important;
+  background-color: #F4F4F4;
+
+  @include breakpoint(medium) {
+    padding: 7px 14px !important;
+  }
+}
+
+.wpc-filter-chips-list li, body .wpc-filter-chips-list li.wpc-filter-chip, li.wpc-filter-chip {
+  margin: 0 !important;
+}
+
+.wpc-filter-chips-list li.wpc-filter-chip--group {
+  a {
+    border-radius: 50px;
+    padding: 3px 12px 4px;
+    font-size: rem-calc(13);
+  }
+}
+
+.wpc-filter-chip-name {
+  max-width: none;
+  white-space: nowrap;
+}
+
+.wpc-custom-selected-terms ul.wpc-filter-chips-list {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wpc_show_bottom_widget .wpc-widget-top-inside .wpc-inner-widget-chips-wrapper .wpc-filter-chips-list {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.wpc_show_bottom_widget .wpc-filters-widget-content {
+  top: 0 !important;
+  border-radius: 0 !important;
+}
+
+.wpc-widget-close-container {
+  display: none !important;
+
+  @include breakpoint(medium) {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0 13px 0;
+    margin: 0 16px;
+    border-bottom: 1px solid #E3E3E3;
+    width: auto !important;
+  }
+
+  a.wpc-widget-close-icon {
+    height: 100%;
+    width: 100%;
+    max-width: 37px;
+
+    .wpc-icon-html-wrapper {
+      display: none !important;
+    }
+
+    &::before {
+      content: "Назад";
+      font-size: rem-calc(14);
+      font-family: $font;
+      color: $black;
+      font-weight: 700;
+    }
+  }
+
+  .wpc-filters-widget-controls-one {
+    text-align: right !important;
+    max-width: 45px;
+  }
+
+  .wpc-filters-widget-controls-one a {
+    font-size: rem-calc(14);
+    font-family: $font;
+    color: $black;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .wpc-widget-popup-title {
+    font-size: rem-calc(24);
+    font-family: $font-headings !important;
+    font-weight: 800;
+    position: relative !important;
+  }
+}
+
+.wpc_show_bottom_widget .wpc-filters-widget-containers-wrapper {
+  top: 80px !important;
+}
+
+.wpc-filters-widget-controls-container {
+  display: none !important;
+}
+
+.js-filter-link {
+  text-decoration: underline !important;
+}
+
+.wpc-filters-main-wrap a.wpc-toggle-a {
+  border-bottom-width: 0px !important;
+  color: $black;
+  font-size: rem-calc(14);
+}
+
+.wpc-see-more-control::after, .wpc-see-less-control::after {
+  content: "";
+  display: inline-block;
+  margin-left: 13px;
+  background: url("../img/chevron-down.svg") no-repeat center;
+  width: 10px;
+  height: 8px;
+}
+
+.wpc-see-more-control::after {
+  transform: rotate(180deg);
+}

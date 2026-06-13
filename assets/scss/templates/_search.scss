@@ -1,0 +1,134 @@
+.adwp-products-archive__results{
+  .search-results_wrapper {
+      &__grid {
+        padding-left: 16px;
+
+        @include breakpoint(medium) {
+          padding-left: 0px;
+        }
+    }
+  }
+}
+
+.search-results_wrapper {
+  margin: 26px 0;
+
+  @include breakpoint(small) {
+   .container {
+    padding: 0 !important;
+   }
+  }
+
+  &__title {
+    @include breakpoint(medium) {
+      margin-bottom: 50px;
+    }
+    @include breakpoint(small) {
+      padding: 0 16px;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+
+    @include breakpoint(xlarge) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @include breakpoint(large) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include breakpoint(small) {
+      gap: 0px;
+    }
+
+  }
+  .brand-series-products__header {
+    margin: 0 0 16px ;
+    @include breakpoint(small) {
+      margin: 0 16px 16px;
+    }
+  }
+
+  &__subtitle {
+    font-size: 28px;
+    margin-top: 40px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__item {
+    padding: 24px;
+    background-color: $white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+
+    h2 {
+      font-family: $font-headings;
+      font-size: rem-calc(24);
+      margin-bottom: 12px;
+
+      a {
+        color: $black;
+        text-decoration: none;
+        transition: color 0.25s ease;
+
+        &:hover {
+          color: darken($black, 20%);
+        }
+      }
+    }
+  }
+
+  &__empty {
+    text-align: center;
+    padding: 48px 0;
+
+    h1 {
+      font-family: $font-headings;
+      font-size: rem-calc(32);
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: rem-calc(18);
+      color: #8f8f8f;
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.woocommerce-products-archive {
+  padding: 48px 0;
+
+  @include breakpoint(medium) {
+    padding: 32px 0;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+
+    @include breakpoint(large) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @include breakpoint(medium) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    @include breakpoint(small) {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+  }
+}

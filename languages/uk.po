@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ad-wp\n"
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "серія"
+msgid_plural "серії"
+msgstr[0] "серія"
+msgstr[1] "серії"
+msgstr[2] "серій"
+
+msgid "категорія"
+msgid_plural "категорії"
+msgstr[0] "категорія"
+msgstr[1] "категорії"
+msgstr[2] "категорій"
+
+msgid "10% OFF"
+msgstr "−10%"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Local pickup discount"
+msgstr "Знижка за самовивіз"
+
+msgid "By choosing local pickup you receive an extra %s discount."
+msgstr "Обираючи самовивіз, Ви отримуєте додаткову знижку за замовлення %s."
+
+msgid "I agree to receive information about promotions by email"
+msgstr "Даю згоду на отримання інформації про промоакції електронною поштою"
+
+msgid "Phone number"
+msgstr "Номер телефону"
+
+msgid "Email address"
+msgstr "Електронна пошта"
+
+msgid "Товари не знайдено"
+msgstr "Товари не знайдено"
+msgid "Знайдено %s видотип"
+msgid_plural "Знайдено %s видотипи"
+msgstr[0] "Знайдено %s видотип"
+msgstr[1] "Знайдено %s видотипи"
+msgstr[2] "Знайдено %s видотипів"

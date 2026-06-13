@@ -1,0 +1,166 @@
+html,
+body {
+  overflow-x: hidden;
+}
+
+html {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  position: static !important;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+
+ul,
+ol {
+  margin: 0 0 20px 0;
+
+  li {
+    &:not(&:last-child) {
+      margin-bottom: 10px;
+    }
+  }
+}
+
+*:last-child {
+  margin-bottom: 0;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 25px;
+  padding-left: 25px;
+
+  @include breakpoint(medium) {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+.min-container {
+  max-width: 1440px;
+  width: 100%;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  padding-right: 40px;
+  padding-left: 40px;
+
+  @include breakpoint(xlarge) {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+  @include breakpoint(medium) {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col {
+  padding: 0 15px;
+  width: 100%;
+  max-width: 100%;
+  flex: 0 0 100%;
+}
+
+.not-found-content {
+  text-align: center;
+}
+
+img {
+  &[data-lazy-src] {
+    transition: opacity 0.3s ease-in-out;
+    opacity: 0;
+  }
+
+  &.pre-lazyload {
+    opacity: 0;
+  }
+
+  &.lazyloaded {
+    opacity: 1;
+  }
+
+  &.skip-lazy {
+    opacity: 1;
+  }
+}
+
+svg.skip-lazy {
+  opacity: 1;
+}
+
+.site-breadcrumbs {
+  background-color: #F6F6F6;
+  padding: 22px 0;
+
+  @include breakpoint(medium) { padding: 15px 0; }
+
+  .breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    a {
+      color: #6D6D6D;
+      font-size: rem-calc(16);
+      font-weight: 400;
+      font-family: $font-headings;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+
+      @include breakpoint(medium) {
+        font-size: rem-calc(14);
+      }
+    }
+  
+    .sep {
+      padding: 0 4px;
+    }
+  }
+}
+
+
+
+
+
+

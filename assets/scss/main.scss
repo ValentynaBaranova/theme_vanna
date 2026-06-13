@@ -1,0 +1,29 @@
+// Import everything from autoload folder
+@import './autoload/fontawesome';
+
+@import './inc/vars';
+@import './inc/mixins';
+@import './inc/global';
+@import './inc/typography';
+@import './inc/header';
+@import './inc/footer';
+@import './templates/home';
+@import './templates/about';
+@import './templates/juventa';
+@import './templates/contact';
+@import './templates/default';
+@import './templates/search';
+@import './templates/filter';
+@import './templates/taxonomy';
+@import './templates/single-product';
+@import './templates/single-page';
+@import './templates/checkout';
+
+// Flexible
+@import 'flexible/_simple-content';
+
+// Parts
+@import 'parts/_loop-product';
+@import 'parts/_loop-product-archive';
+@import 'parts/_loop-category';
+@import 'parts/_loop-post';

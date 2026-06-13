@@ -1,0 +1,64 @@
+{
+    "key": "group_69a93f3b7551b",
+    "title": "TMPL: Single Page",
+    "fields": [
+        {
+            "key": "field_69a93f3ccaeb2",
+            "label": "Page Icon",
+            "name": "page_icon",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "thumbnail"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "88"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "89"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "90"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1772706535
+}

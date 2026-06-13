@@ -1,0 +1,272 @@
+.footer {
+  margin-top: auto;
+  color: $dark-bg-text;
+
+  a {
+    font-family: $font;
+    color: $dark-bg-text;
+    text-decoration: none;
+    transition: color 0.25s ease;
+
+    &:hover {
+      color: $white;
+    }
+  }
+
+  &__top {
+    padding: 24px 0 48px;
+    background-color: #353535;
+  }
+
+  &__top-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 50px;
+
+    @include breakpoint(large) {
+      grid-template-columns: repeat(6, 1fr);
+      
+      
+      > .footer__col:first-child {
+        grid-column: span 3;
+      }
+
+     
+      > .footer__col:nth-child(2) {
+        grid-column: span 3;
+      }
+      
+     
+      > .footer__col:nth-child(n+3) {
+        grid-column: span 2;
+      }
+    }
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__col--brand {
+    display: flex;
+    gap: 6px;
+    min-width: 325px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  &__col-title {
+    font-family: $font-headings;
+    font-weight: 500;
+    font-size: 16px;
+    color: $white;
+    margin-bottom: 4px;
+  }
+
+
+
+  &__logo-img {
+    display: inline-block;
+    max-width: 60px;
+    height: auto;
+  }
+
+  &__logo-text {
+    font-family: $font-headings;
+    font-size: 31px;
+    font-weight: 500;
+    color: $white;
+
+    @include breakpoint(small) {
+      font-size: 28px;
+    }
+  }
+
+    &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__contacts-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  &__contacts-label {
+    font-family: $font-headings;
+    font-size: 14px;
+    font-weight: 400;
+    color: $white;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  &__contacts-values {
+    display: flex;
+    flex-direction: column;
+
+    a {
+      font-size: 12px;
+      font-weight: 400;
+      color: #c8c8c8;
+    }
+  }
+
+  &__contacts-values--inline {
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    a {
+      display: inline;
+    }
+  }
+
+  &__contacts-sep {
+    color: inherit;
+    width: 3px;
+  }
+
+  &__contacts-text {
+    font-family: $font;
+    color: #c8c8c8;
+    line-height: 1.6;
+    font-size: 12px;
+  }
+
+  &__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    a {
+      color: $dark-bg-text;
+      font-size: 14px;
+      font-weight: 400;
+    }
+  }
+
+  &__link-count {
+    font-size: 12px;
+    color: #b3b3b3;
+  }
+
+  &__links-more {
+    color: #b3b3b3;
+    font-size: 13px;
+  }
+
+  &__nav a {
+      font-family: $font-headings;
+      color: $white;
+      font-size: 16px;
+      font-weight: 400;
+
+      &:hover {
+        color: #8f8f8f;
+      }
+    }
+
+  &__col-title-social {
+    font-size: 24px;
+    font-weight: 500;
+    color: $white;
+    margin-bottom: 4px;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  &__social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: #F4F4F4;
+    border-radius: 50%;
+
+    &:hover {
+      background-color: #d8d8d8;
+    }
+  }
+
+  &__social-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+  }
+
+  &__bottom {
+    background-color: #292929;
+    padding: 16px 0;
+    font-size: 14px;
+    color: $dark-bg-text;
+
+    p {
+      line-height: 1;
+    }
+  }
+
+  &__bottom-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+
+  &__bottom-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  &__bottom-images {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  &__bottom-img {
+    height: 20px;
+    width: auto;
+    display: block;
+  }
+
+  @include breakpoint(medium) {
+    &__top-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    &__bottom-row {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    &__bottom-right {
+      justify-content: flex-start;
+    }
+  }
+}
